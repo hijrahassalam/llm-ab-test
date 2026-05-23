@@ -1,0 +1,26 @@
+{
+  "models": [
+    {
+      "name": "gpt-4",
+      "handler": "./handlers/openai.js"
+    },
+    {
+      "name": "mimo",
+      "handler": "./handlers/mimo.js"
+    },
+    {
+      "name": "claude-3",
+      "handler": "./handlers/anthropic.js"
+    }
+  ],
+  "prompts": [
+    "Explain quantum computing in simple terms",
+    "Write a Python function to find prime numbers",
+    "What are the SOLID principles in software engineering?",
+    "Compare REST and GraphQL APIs",
+    "Explain how neural networks learn"
+  ],
+  "judge": "./judges/quality-judge.js",
+  "iterations": 10,
+  "output": "results.json"
+}

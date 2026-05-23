@@ -1,0 +1,40 @@
+{
+  "name": "llm-ab-test",
+  "version": "1.0.0",
+  "description": "A/B test LLM models and prompts with statistical significance. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "llm-ab-test": "./cli.js"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./stats": "./lib/stats.js",
+    "./experiment": "./lib/experiment.js"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": [
+    "llm",
+    "ab-testing",
+    "benchmark",
+    "openai",
+    "anthropic",
+    "xiaomi",
+    "mimo",
+    "gpt",
+    "claude",
+    "statistical-testing",
+    "zero-dependencies"
+  ],
+  "author": "hijrahassalam",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hijrahassalam/llm-ab-test.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
